@@ -1,0 +1,345 @@
+body{
+    margin: 0;
+    background-color: black;
+    min-height: 200vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+
+.profielfoto-container{
+    position: absolute;
+    left: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.profielfoto{
+    width: 520px;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+.profielfoto:hover{
+    box-shadow: 0 0 50px #27DAF5;
+    transform: scale(1.05);
+}
+
+.introductie{
+    position: absolute;
+    right: 220px;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 450px;
+}
+
+.introductie h1{
+    color: #27DAF5;
+    margin-bottom: 25px;
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.introductie p{
+    color: white;
+    margin: 8px 0;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.resume-section{
+    position: absolute;
+    top: 800px;
+    left: 40px;
+    max-width: 300px;
+    display: block;
+    z-index: 1000;
+}
+
+.resume-section h2{
+    color: white;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.navbar{
+    position: fixed;
+    top: 20px;
+    right: 40px;
+    display: flex;
+    gap: 20px;
+    z-index: 1000;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover{
+    color: #27DAF5;
+    transform: scale(1.1);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#home{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.resume-container{
+    position: absolute;
+    top: 800px;
+    left: 200px;
+    max-width: 300px;
+    display: none;
+    z-index: 1000;
+}
+/* deze resume is Werkervaring*/
+.resume-item{
+    padding: 20px;
+    width: 300px;
+    position: absolute;
+    top: 770px;
+    left: 700px;
+    z-index: 1000;
+    display: none;
+}
+
+.resume-item h2{
+    color: #27DAF5;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.resume-item p{
+    color: white;
+    font-size: 20px;
+    margin: 5px 0;
+}
+/* Deze is taalkennis */
+.resume-section{
+    position: absolute;
+    top: 780px;
+    left: 1200px;
+    max-width: 300px;
+    display: none;
+    z-index: 1000;
+}
+
+.resume-section h2{
+    color: #27DAF5;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.resume-section p{
+    color: white;
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.resume-info{
+    position: absolute;
+    top: 800px;
+    left: 250px;
+    max-width: 300px;
+    color: white;
+    font-size: 20px;
+    z-index: 1000;
+    display: none;
+}
+
+.resume-info h2{
+    color: #27DAF5;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+
+.resume-info p{
+    margin: 5px 0;
+}
+
+.resume-vaardigheden{
+    position: absolute;
+    top: 1200px;
+    left: 250px;
+    max-width: 300px;
+    color: white;
+    font-size: 20px;
+    z-index: 1000;
+}
+
+.resume-vaardigheden h2{
+    color: #27DAF5;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.resume-vaardigheden p{
+    margin: 5px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.resume-vaardigheden span{
+    margin-right: 10px;
+}
+
+.page-content{
+    flex: 1;
+    padding: 40px;
+}
+
+footer{
+    width: 100%;
+    color: #27DAF5;
+    padding: 20px 0;
+    margin-top: 900px;
+}
+
+.footer-container{
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.footer-left{
+    text-align: left;
+    flex: 1;
+}
+
+.footer-center{
+    text-align: center;
+    flex: 1;
+}
+
+.footer-right{
+    text-align: right;
+    flex: 1;
+}
+
+.footer-container a{
+    text-decoration: none;
+    color: #27DAF5;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.footer-container a:hover{
+    color: #27DAF5;
+    transform: scale(1.3);
+}
+
+@media (max-width: 576px){
+    .profielfoto-container{
+        position: relative;
+        left: 0;
+        top: 0;
+        transform: none;
+        text-align: center;
+        margin: 20px auto;
+    }
+
+    .profielfoto{
+        width: 250px;
+        height: 250px;
+    }
+
+    .introductie{
+        position: relative;
+        right: 0;
+        top: 0;
+        transform: none;
+        max-width: 90%;
+        text-align: center;
+        margin: 20px auto;
+    }
+
+    .resume-item,
+    .resume-info,
+    .resume-vaardigheden,
+    .resume-section{
+        position: relative;
+        left: 0;
+        top: 0;
+        max-width: 90%;
+        margin: 20px auto;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right{
+        flex: unset;
+        text-align: center;
+    }
+}
+@media (min-width: 992px){
+    .profielfoto-container{
+        left: 80px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .profielfoto{
+        width: 520px;
+        height: 520px;
+    }
+    .introductie{
+        position: absolute;
+        right: 220px;
+        top: 50%;
+        transform: translateY(-50%);
+        max-width: 450px;
+    }
+    .resume-item{
+        left: 700px;
+        top: 770px;
+    }
+    .resume-section{
+        left: 1200px;
+        top: 780px;
+    }
+    .reusme-vaardigheden{
+        left: 250px;
+        top: 1200px;
+    }
+    .footer-left,
+    .footer-center,
+    .footer-right{
+        text-align: left;
+        flex: 1;
+    }
+    .footer-center{
+        text-align: center;
+    }
+    .footer-right{
+        text-align: right;
+    }
+}

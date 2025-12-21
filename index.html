@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <a href="#home">home</a>
+    <a href="#resume">resume</a>
+</nav>
+<div id="home">
+    <div class="profielfoto-container">
+        <a href="https://www.linkedin.com/in/reynisioperez/" target="_blank">
+            <img src="Rey.jpeg" alt="Foto Reynisio Perez" class="profielfoto"/>
+        </a>
+    </div>
+    <div class="introductie">
+        <h1>Introductie</h1>
+        <p>
+            Ik ben Reynisio Perez, geboren op 28/02/2007.
+            Ik kom uit een gezin met drie broertjes en één zusje.
+            Ik hou ervan om actief bezig te zijn en zit niet graag stil.
+            Sport en beweging geven mij energie en motivatie.
+            Daarnaast ben ik iemand die graag bijleert en zichzelf blijft ontwikkelen.
+        </p>
+    </div>
+</div>
+<div id="resume" class="resume-section">
+    <h2>taalkennis</h2>
+    <p>Nederlands: Goed</p>
+    <p>Engels: Schoolkennis</p>
+    <p>Frans: Schoolkennis</p>
+    <p>Spaans: Beginner</p>
+</div>
+<div class="resume-item">
+    <h2>Werkervaring</h2>
+    <p>Functie: Helpen</p>
+    <p>Organisatie: Werkhuizen Hengeloef</p>
+    <p>Periode: 22 april tot 20 mei</p>
+    <p>Beschrijving: Ik moest collega's helpen meet machines poetsen opruimen en ik moest helpen CNC programmeren en werkstukken maken voor het bedrijf.</p>
+</div>
+<div class="resume-info">
+    <h2>Info</h2>
+    <p>Geboren: 28/02/2007</p>
+    <p>Nationaliteit: Belg</p>
+    <p>Gmail: Reynisio.perez@gmail.com</p>
+    <p>Nummer: 0488 15 22 19</p>
+    <p>Adres: Brentjestraat 14 Genk</p>
+</div>
+<div class="resume-vaardigheden">
+    <h2>Vaardigheden</h2>
+    <p>Probleemoplossend denken: Goed</p>
+    <p>Luisteren: Goed</p>
+    <p>Samenwerken: Goed</p>
+    <p>Stressbestendigheid: Goed</p>
+    <p>Zelfmotivatie: Goed</p>
+</div>
+<script>
+    window.addEventListener('scroll', function(){
+        const resumeItem = document.querySelector('.resume-item');
+        const resume = document.querySelector('#resume');
+        const resumeInfo = document.querySelector('.resume-info');
+        const resumeVaardigheden = document.querySelector('.resume-vaardigheden');
+        if(window.scrollY > 0){
+            resume.style.display = 'block';
+        } else {
+            resume.style.display = 'none';
+        }
+        if(window.scrollY > 0){
+            resumeItem.style.display = 'block';
+        } else {
+            resumeItem.style.display = 'none';
+        }
+        if(window.scrollY > 0){
+            resumeInfo.style.display = 'block';
+        } else {
+            resumeInfo.style.display = 'none';
+        }
+        if(window.scrollY > 0){
+            resumeVaardigheden.style.display = 'block';
+        } else {
+            resumeVaardigheden.style.display = 'none';
+        }
+    });
+</script>
+<footer>
+    <div class="footer-container">
+        <div class="footer-left">
+            <p>Reynisio Perez Klas: 1PROc</p>
+        </div>
+        <div class="footer-center">
+            <p>Opdracht curriculum vitae</p>
+        </div>
+        <div class="footer-right">
+            <a href="http://localhost:63342/curriculum-vitae-ReynisioPerezPXL/index.html?_ijt=3af8s5qobu9d4judh0vjdv8861&_ij_reload=RELOAD_ON_SAVE" target="_blank">Terug naar boven</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
